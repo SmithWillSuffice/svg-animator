@@ -15,11 +15,11 @@ The idea is to work with local software, without using LLM slop, and
 keep your little cartoon animations your own imaginative craft work.
 Like xkcd for anime.
 
-The Krita plugin allwos you to simple characters, props and diagrams in 
+The Krita plugin allows you to simple characters, props and diagrams in 
 Inkscape, describe their motion with keyframes in a JSON file, and let 
 the plugin generate separately editable animation layers in Krita. It is 
 intended for short stick-figure comics, educational illustrations and 
-mathematical or scientific animations. But LOW ENEGRY usage.
+mathematical or scientific animations. But LOW ENERGY usage.
 
 ![Three actual rendered frames: opening shot, ball experiment and upside-down reveal](docs/images/testing_gravity_storyboard.png)
 
