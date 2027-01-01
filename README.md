@@ -1,8 +1,25 @@
 # SVG Animator for Krita
 
+[![Engine tests](https://github.com/SmithWillSuffice/svg-animator/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/SmithWillSuffice/svg-animator/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python&logoColor=white)
+![Krita](https://img.shields.io/badge/Krita-5.0.8_tested-blue?logo=krita)
+[![License](https://img.shields.io/badge/License-GPL--3.0--or--later-purple)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/SmithWillSuffice/svg-animator)](https://github.com/SmithWillSuffice/svg-animator/releases)
+
+
 **Minimalist cartoon animation with Inkscape, Krita and a little JSON.**
 
-SVG Animator is a small Python extension for Krita. Draw simple characters, props and diagrams in Inkscape, describe their motion with keyframes in a JSON file, and let the plugin generate separately editable animation layers in Krita. It is intended for short stick-figure comics, educational illustrations and mathematical or scientific animations.
+SVG Animator is a small Python extension for Krita. 
+
+The idea is to work with local software, without using LLM slop, and 
+keep your little cartoon animations your own imaginative craft work.
+Like xkcd for anime.
+
+The Krita plugoin allwos you to simple characters, props and diagrams in 
+Inkscape, describe their motion with keyframes in a JSON file, and let 
+the plugin generate separately editable animation layers in Krita. It is 
+intended for short stick-figure comics, educational illustrations and 
+mathematical or scientific animations. But LOW ENEGRY usage.
 
 ![Three actual rendered frames: opening shot, ball experiment and upside-down reveal](docs/images/testing_gravity_storyboard.png)
 
