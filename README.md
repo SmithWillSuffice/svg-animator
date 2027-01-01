@@ -15,7 +15,7 @@ The idea is to work with local software, without using LLM slop, and
 keep your little cartoon animations your own imaginative craft work.
 Like xkcd for anime.
 
-The Krita plugoin allwos you to simple characters, props and diagrams in 
+The Krita plugin allwos you to simple characters, props and diagrams in 
 Inkscape, describe their motion with keyframes in a JSON file, and let 
 the plugin generate separately editable animation layers in Krita. It is 
 intended for short stick-figure comics, educational illustrations and 
@@ -23,7 +23,13 @@ mathematical or scientific animations. But LOW ENEGRY usage.
 
 ![Three actual rendered frames: opening shot, ball experiment and upside-down reveal](docs/images/testing_gravity_storyboard.png)
 
-*Testing Gravity*, the included eight-second example. The images above are rendered from the supplied SVG artwork and animation specification.
+*Testing Gravity*, the included eight-second example. The images above 
+are rendered from the supplied SVG artwork and animation specification.
+
+**Note:** I left you some homework in this example. The persons feet 
+should have magnetic shoes, and you should line up the magnet with 
+their shoe. You can open the project in Krita and make the adjustments, 
+or edit the Inkscape SVG source and JSON, your choice.
 
 ## Contents
 
