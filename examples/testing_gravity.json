@@ -1,0 +1,111 @@
+{
+  "name": "Testing Gravity",
+  "width": 640,
+  "height": 360,
+  "fps": 12,
+  "frames": 96,
+  "camera": {
+    "pivot": [
+      320,
+      180
+    ],
+    "keys": [
+      {
+        "frame": 0,
+        "scale": 1.65
+      },
+      {
+        "frame": 43,
+        "scale": 1.65
+      },
+      {
+        "frame": 72,
+        "scale": 0.78,
+        "angle": 180,
+        "ease": "smooth"
+      }
+    ]
+  },
+  "layers": [
+    {
+      "name": "white",
+      "svg": "white.svg",
+      "world": false
+    },
+    {
+      "name": "room",
+      "svg": "room.svg"
+    },
+    {
+      "name": "magnet",
+      "svg": "magnet.svg"
+    },
+    {
+      "name": "person",
+      "svg": "person.svg"
+    },
+    {
+      "name": "ball",
+      "svg": "ball.svg",
+      "keys": [
+        {
+          "frame": 0
+        },
+        {
+          "frame": 23
+        },
+        {
+          "frame": 35,
+          "y": -157,
+          "ease": "ease_in"
+        },
+        {
+          "frame": 37,
+          "y": -147
+        },
+        {
+          "frame": 40,
+          "y": -157
+        },
+        {
+          "frame": 43,
+          "y": -157
+        }
+      ]
+    },
+    {
+      "name": "intro",
+      "svg": "intro.svg",
+      "world": false,
+      "keys": [
+        {
+          "frame": 0
+        },
+        {
+          "frame": 23
+        },
+        {
+          "frame": 24,
+          "opacity": 0,
+          "ease": "hold"
+        }
+      ]
+    },
+    {
+      "name": "outro",
+      "svg": "outro.svg",
+      "world": false,
+      "keys": [
+        {
+          "frame": 0,
+          "opacity": 0
+        },
+        {
+          "frame": 73,
+          "opacity": 1,
+          "ease": "hold"
+        }
+      ]
+    }
+  ]
+}

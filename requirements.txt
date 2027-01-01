@@ -1,0 +1,4 @@
+# No third-party pip packages are required at runtime.
+# Krita supplies the krita Python API and PyQt5.
+# System requirements: Python-enabled Krita 5.x and Inkscape on PATH.
+# FFmpeg is optional for exporting video from Krita.

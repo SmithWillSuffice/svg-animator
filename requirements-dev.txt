@@ -1,0 +1,3 @@
+-r requirements.txt
+# Used only by the automated raster regression tests and preview generator.
+Pillow>=10.2

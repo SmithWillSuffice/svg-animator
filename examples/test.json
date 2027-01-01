@@ -1,0 +1,28 @@
+{
+  "name": "Smoke test",
+  "width": 640,
+  "height": 360,
+  "fps": 12,
+  "frames": 13,
+  "layers": [
+    {
+      "name": "white",
+      "svg": "white.svg",
+      "world": false
+    },
+    {
+      "name": "test_ball",
+      "svg": "test_ball.svg",
+      "keys": [
+        {
+          "frame": 0
+        },
+        {
+          "frame": 12,
+          "x": 320,
+          "ease": "linear"
+        }
+      ]
+    }
+  ]
+}

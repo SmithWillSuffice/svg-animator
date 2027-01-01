@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+# Editors and desktop
+*~
+*.bak
+.DS_Store
+.vscode/
+.idea/
+# Generated project and release files
+*.kra
+*.kra~
+*.mp4
+*.webm
+*.gif.tmp
+/dist/
+/build/
+/frames/
